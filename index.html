@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vüsal Süleymanov | Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-glow"></div>
+    <div id="particles-js"></div>
+    
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">Vüsal<span>.</span></a>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        
+        <nav class="navbar">
+            <a href="#home" class="nav-link">Əsas</a>
+            <a href="#about" class="nav-link">Haqqımda</a>
+            <a href="#projects" class="nav-link">Layihələrim</a>
+            <a href="#completed-works" class="nav-link">Təhvil İşlər</a>
+            <a href="#experience" class="nav-link">Təcrübə</a>
+            <a href="#contact" class="nav-link">Əlaqə</a>
+        </nav>
+
+    </header>
+
+    <main>
+                <section class="home" id="home">
+        
+        <div class="home-content">
+            <h3>Salam, Mən</h3>
+            <h1>Vüsal Süleymanov</h1>
+            <h3><span class="multiple-text"></span></h3>
+            <p>
+                İnnovasiyalar vasitəsilə kənd təsərrüfatı və texnologiya dünyasında fərq yaratmağı hədəfləyən əzmkarlıqla çalışan bir gənc.
+            </p>
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/vusalsoff" target="_blank" class="social-3d"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/vusalsoff" target="_blank" class="social-3d"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/vusal.sf" target="_blank" class="social-3d"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#projects" class="btn">Layihələrimə Bax</a>
+        </div>
+        
+        <div class="home-img">
+            <div class="img-box">
+                <img src="assets/images/profile.jpg" alt="Vusal Suleymanov" style="width: 100%; height: 100%; object-fit: cover; transform: translateZ(20px); border-radius: 50%;">
+            </div>
+        </div>
+    </section>
+
+<section class="about" id="about">
+        <h2 class="heading">Haqqımda <span>Kiməm Mən?</span></h2>
+        
+        
+        <div class="video-banner-container" style="position: relative; width: 100%; max-width: 1200px; border-radius: 2rem; overflow: hidden; box-shadow: 0 15px 40px rgba(0,255,136,0.3); border: 2px solid rgba(255,255,255,0.1); aspect-ratio: 21/9; margin: 0 auto 5rem; background: #000;" onmouseenter="hoverVideo()" onmouseleave="unhoverVideo()">
+            <img src="assets/images/banner.png" id="bannerImage" alt="Vusal Suleymanov Banner" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; transition: opacity 0.6s ease;">
+            <iframe id="ytplayer" src="about:blank" referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; border: none;" allow="autoplay; encrypted-media"></iframe>
+        </div>
+        
+        <div class="bento-grid">
+
+            
+            <!-- Main Bio -->
+            <div class="bento-box bento-large">
+                <i class="fa-solid fa-user-astronaut bento-icon"></i>
+                <h3>Vüsal Süleymanov</h3>
+                <p>2003-cü il təvəllüdlü, Azərbaycan Dövlət Aqrar Universitetinin Kompüter Mühəndisliyi tələbəsiyəm. Texnologiya və biznesə olan ehtirasım, maneələrə baxmayaraq daim irəli getməyimi təmin edir.</p>
+                <p class="quote">"Bizim qarşımıza nə qədər maneə çıxsa da, təslim olmaq kimi bir seçimimiz yoxdur."</p>
+            </div>
+            
+            <!-- Military -->
+            <div class="bento-box bento-medium">
+                <i class="fa-solid fa-shield-halved bento-icon"></i>
+                <h3>Hərbi Xidmət</h3>
+                <p>Qarabağ bölgəsində xidmət edərək qazandığım intizam və dözümlülük xarakterimin əsasını təşkil edir.</p>
+            </div>
+            
+            <!-- Mentorship -->
+            <div class="bento-box bento-medium">
+                <i class="fa-solid fa-chalkboard-user bento-icon"></i>
+                <h3>İT Təlimçi</h3>
+                <p>Gənclərə İT sahəsinin sirlərini öyrədirəm. Həm onlayn, həm də əyani təlimlər vasitəsilə 100-lərlə tələbəyə mentorluq etmişəm.</p>
+            </div>
+            
+            <!-- Innovation -->
+            <div class="bento-box bento-small">
+                <i class="fa-solid fa-lightbulb bento-icon"></i>
+                <h3>İnnovasiya</h3>
+                <p>Aqrar startap dünyası (iFerm, RoboX)</p>
+            </div>
+            
+            <!-- Stats -->
+            <div class="bento-box bento-small">
+                <h3 class="stat-number"><span class="counter" data-target="6">0</span>+</h3>
+                <p>Peşəkar Sertifikat</p>
+            </div>
+            
+        </div>
+        
+        
+        <!-- Detailed Biography Section -->
+        <div class="bio-container" style="max-width: 1100px; margin: 5rem auto; display: flex; flex-direction: column; gap: 3rem;">
+            
+            <div class="bio-card" style="background: linear-gradient(145deg, rgba(20, 30, 50, 0.4), rgba(5, 10, 20, 0.6)); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.05); padding: 4rem; border-radius: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: 0.5s;">
+                <h3 style="font-size: 2.8rem; color: #fff; margin-bottom: 2rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-user-graduate" style="color: #00ff88; margin-right: 1rem;"></i> Təhsil və Hərbi Xidmət</h3>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8; margin-bottom: 1.5rem;">Mən, Vüsal Süleymanov Ramiz oğlu, 01 iyun 2003-cü ildə Bakı şəhərində anadan olmuşam. İlk ali təhsil istiqamətimə Azərbaycan Dövlət Neft və Sənaye Universitetinin nəzdindəki Sənaye və Texnologiya Kollecində başlamışam. Lakin 18 yaşım tamam olduğu üçün hərbi xidmətə yollanmış və N saylı hərbi hissədə 1 il 6 ay müddətində xidmət etmişəm. Xidmət dövründə <strong style="color: #fff;">Qarabağ bölgəsində</strong> və işğaldan azad edilmiş digər ərazilərdə Vətən qarşısında üzərimə düşən vəzifələri məsuliyyətlə yerinə yetirmişəm.</p>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8;">Qayıtdıqdan sonra "Kompüter sistemlərinin təmiri və servisi" ixtisasını uğurla başa vurmuşam. Hazırda <strong style="color: #fff;">Azərbaycan Dövlət Aqrar Universitetinin</strong> Mühəndislik fakültəsinin Kompüter Mühəndisliyi ixtisası üzrə I kurs tələbəsiyəm. İT sahəsində müxtəlif kursları bitirərək 6 sertifikata layiq görülmüşəm və əldə etdiyim bilikləri gənclərə həm əyani, həm də onlayn təlimlər vasitəsilə öyrədirəm.</p>
+            </div>
+
+            <div class="bio-card" style="background: linear-gradient(145deg, rgba(20, 30, 50, 0.4), rgba(5, 10, 20, 0.6)); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.05); padding: 4rem; border-radius: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: 0.5s;">
+                <h3 style="font-size: 2.8rem; color: #fff; margin-bottom: 2rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-rocket" style="color: #00d4ff; margin-right: 1rem;"></i> iFerm və İnnovasiya Yolu</h3>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8; margin-bottom: 1.5rem;">Texnologiya, biznes və marketinqə marağım 14 yaşımdan formalaşıb. ADAU-da İnnovasiyalar Mərkəzinin direktoru ilə görüşüm aqrar innovasiya ekosisteminə qədəm qoymağımla nəticələndi. İlk layihəm olan <strong style="color: #fff;">iFerm</strong> – kənd təsərrüfatı texnikalarının təmiri və servisini vahid platformada birləşdirən bir sistemdir. Bu ideya yaxın qohumumun texnika nasazlığı zamanı usta tapmaqda çətinlik çəkməsi nəticəsində yarandı.</p>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8;">2025-ci ilin oktyabrında <strong style="color: #fff;">Xankəndi şəhərində</strong> keçirilən Bootcamp və Aqrar Biznes Festivalında iFerm-in Pitch Deck təqdimatını etdim. Eyni zamanda, KTN və Aqrar İnnovasiya Mərkəzi tərəfindən "Dəqiq kənd təsərrüfatında süni intellektin tətbiqi" proqramının Mentor Dəstəyi proqramını uğurla başa vuraraq sertifikatla təltif olundum.</p>
+            </div>
+
+            <div class="bio-card" style="background: linear-gradient(145deg, rgba(20, 30, 50, 0.4), rgba(5, 10, 20, 0.6)); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.05); padding: 4rem; border-radius: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: 0.5s;">
+                <h3 style="font-size: 2.8rem; color: #fff; margin-bottom: 2rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-robot" style="color: #ff007f; margin-right: 1rem;"></i> RoboX Layihəsi və Uğurlar</h3>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8; margin-bottom: 1.5rem;">Digər mühüm layihəm <strong style="color: #fff;">RoboX</strong>-dur. Bu, əkin sahələrində xəstəlik və zərərvericiləri real vaxtda aşkarlayan, LIDAR sensorları ilə maneələri aşan və UV-C texnologiyası ilə xəstəliklərin qarşısını alan avtonom robot sistemidir.</p>
+                <p style="font-size: 1.6rem; color: #94a3b8; line-height: 1.8;">RoboX Caspian Agro Week sərgisində dövlət rəsmilərinə təqdim olunmuş və pilot test mərhələsi üçün KTN tərəfindən 1 illik inkişaf müddəti ilə dəstəklənmişdir. Hazırda RoboX ilə <strong style="color: #fff;">TEKNOFEST 2026</strong> final mərhələsinə və <strong style="color: #fff;">WRCC</strong> (World Robot Caspian Cup) yarışmasının finalistləri sırasına yüksəlmişik.</p>
+            </div>
+
+            <div class="bio-card" style="background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 212, 255, 0.1)); backdrop-filter: blur(15px); border: 1px solid rgba(0, 255, 136, 0.3); padding: 4rem; border-radius: 2rem; box-shadow: 0 10px 30px rgba(0,255,136,0.15); text-align: center; margin-top: 2rem;">
+                <i class="fa-solid fa-quote-left" style="font-size: 3.5rem; color: #00ff88; margin-bottom: 2rem; filter: drop-shadow(0 0 10px rgba(0,255,136,0.5));"></i>
+                <p style="font-size: 2rem; color: #fff; line-height: 1.8; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-style: italic;">
+                    Məqsədim innovativ texnologiyalar vasitəsilə kənd təsərrüfatının inkişafına töhfə vermək, Azərbaycanı beynəlxalq arenalarda layiqincə təmsil etməkdir. Çünki bizim təslim olmaq kimi bir seçimimiz yoxdur. Bizim yolumuz yalnız irəliyə doğrudur!
+                </p>
+            </div>
+
+        </div>
+        
+        <div class="about-action"
+>
+            <a href="#experience" class="btn">Təcrübəmə Bax</a>
+        </div>
+    </section>
+
+<section class="projects" id="projects">
+        <h2 class="heading">Mənim <span>Layihələrim</span></h2>
+
+        <div class="projects-container">
+            <div class="projects-box">
+                <i class="fa-solid fa-tractor"></i>
+                <h3>iFerm</h3>
+                <p>
+                    Kənd təsərrüfatı texnikalarının təmiri və servisi üçün nəzərdə tutulmuş platformadır.
+                    Fermerlərlə ustaları bir araya gətirərək kənd təsərrüfatında rast gəlinən texnika nasazlığı probleminə operativ həll təqdim edir.
+                    Müxtəlif hakaton, bootcamp və beynəlxalq sərgilərdə uğurla nümayiş olunub.
+                </p>
+                <a href="https://vusalsoff.github.io/ifermnet/" target="_blank" class="btn" style="margin-top:2rem;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Sayta Keçid</a>
+            </div>
+
+            <div class="projects-box" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div style="width: 100%; height: 250px; position: relative; overflow: hidden;">
+                    <video src="assets/videos/robox-trailer.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.9)); z-index: 1;"></div>
+                    <i class="fa-solid fa-robot" style="position: absolute; bottom: 2rem; left: 2rem; font-size: 3rem; color: var(--main-color); z-index: 2; margin: 0; background: none; -webkit-text-fill-color: var(--main-color);"></i>
+                </div>
+                <div style="padding: 3rem; flex: 1; display: flex; flex-direction: column;">
+                    <h3 style="margin-bottom: 1.5rem;">RoboX</h3>
+                    <p style="margin-bottom: 2rem; flex: 1;">
+                        Əkin sahələrində xəstəlik və zərərvericiləri real vaxt rejimində aşkarlayan avtonom robot sistemidir.
+                        LIDAR sensorları və UV-C texnologiyası ilə işləyir. Layihə Kənd Təsərrüfatı Nazirliyi tərəfindən yüksək qiymətləndirilib.
+                        TEKNOFEST 2026 və WRCC finalçısıdır.
+                    </p>
+                    <a href="javascript:void(0)" class="btn" style="margin-top: auto;" onclick="openVideoModal()"><i class="fa-solid fa-play"></i> Videoları İzlə</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="completed-works" id="completed-works">
+        <h2 class="heading">Təhvil Verilən <span>Layihələr</span></h2>
+
+        <div class="works-grid">
+            
+            <!-- Work 1: WeDrink -->
+            <div class="work-card">
+                <div class="browser-mockup">
+                    <div class="browser-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <div class="browser-url">wedrink-menu.vercel.app</div>
+                    </div>
+                    <div class="browser-body">
+                        <!-- We use an iframe or just a beautiful glowing placeholder with the title -->
+                        <div class="work-preview">
+                            <i class="fa-solid fa-mug-hot preview-icon"></i>
+                            <h4>WeDrink Menu</h4>
+                            <p>Rəqəmsal Restoran Menyusu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>WeDrink Restoran</h3>
+                    <p>Müştəri üçün hazırlanmış xüsusi rəqəmsal menyu platforması. Sürətli, responsiv və interaktiv istifadəçi təcrübəsi ilə təhvil verilib.</p>
+                    <a href="https://wedrink-menu.vercel.app/restoran/wedrink" target="_blank" class="btn-read-more"><i class="fa-solid fa-arrow-up-right-from-square"></i> Canlı Bax</a>
+                </div>
+            </div>
+
+            <!-- Work 2: KingEdu -->
+            <div class="work-card">
+                <div class="browser-mockup">
+                    <div class="browser-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <div class="browser-url">kingedu.az</div>
+                    </div>
+                    <div class="browser-body">
+                        <div class="work-preview">
+                            <i class="fa-solid fa-graduation-cap preview-icon"></i>
+                            <h4>KingEdu</h4>
+                            <p>Təhsil Mərkəzi Veb-saytı</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>KingEdu Tədris Mərkəzi</h3>
+                    <p>Tədris mərkəzinin fəaliyyətini əks etdirən, tələbələrin və valideynlərin məlumat almasını asanlaşdıran müasir və premium veb-sayt layihəsi.</p>
+                    <a href="https://kingedu.az/" target="_blank" class="btn-read-more"><i class="fa-solid fa-arrow-up-right-from-square"></i> Canlı Bax</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+<section class="experience" id="experience" style="padding-top: 12rem;">
+        <h2 class="heading">Mənim <span>Təcrübəm</span></h2>
+
+        <!-- Work Experience Timeline -->
+        <h3 style="text-align: center; font-size: 3rem; color: #fff; margin-bottom: 4rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-briefcase" style="color: var(--main-color);"></i> İş Təcrübəsi</h3>
+        
+        <div class="timeline">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Qrafik Dizayner</h3>
+                    <p style="color: var(--main-color); font-weight: bold; margin-bottom: 1rem;">Enactus | Mart 2026 - Hazırda</p>
+                    <p>Qrafik dizayn və vizual kommunikasiya sahəsində fəaliyyət.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Təsisçi (Founder)</h3>
+                    <p style="color: var(--main-color); font-weight: bold; margin-bottom: 1rem;">iFerm | Oktyabr 2025 - Hazırda</p>
+                    <p>Kənd təsərrüfatı texnikalarının təmiri və servisini rəqəmsallaşdıran iFerm platformasının rəhbəri. Fermerlər və ustalar üçün vahid rəqəmsal ekosistemin qurulması, məhsul strategiyası və texniki inkişafın idarə edilməsi.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Front-End Development Təlimçisi</h3>
+                    <p style="color: var(--main-color); font-weight: bold; margin-bottom: 1rem;">Fərdi Fəaliyyət | Mart 2025 - Hazırda</p>
+                    <p>Gənclərə Front-End proqramlaşdırma (HTML, CSS, JavaScript, React) dərslərinin tədrisi. Layihə əsaslı öyrənmə metodu ilə yüzlərlə tələbəyə mentorluq.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Education Timeline -->
+        <h3 style="text-align: center; font-size: 3rem; color: #fff; margin: 8rem 0 4rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-graduation-cap" style="color: var(--secondary-color);"></i> Təhsil və Akademik İnkişaf</h3>
+        
+        <div class="timeline">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: var(--secondary-color); box-shadow: 0 0 20px var(--secondary-color), inset 0 0 10px var(--secondary-color);"></div>
+                <div class="timeline-content" style="border-color: rgba(0, 212, 255, 0.3);">
+                    <h3>Kompüter Mühəndisliyi (Bakalavr)</h3>
+                    <p style="color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem;">Azərbaycan Dövlət Aqrar Universiteti | Sent 2025 - İyun 2029</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: var(--secondary-color); box-shadow: 0 0 20px var(--secondary-color), inset 0 0 10px var(--secondary-color);"></div>
+                <div class="timeline-content" style="border-color: rgba(0, 212, 255, 0.3);">
+                    <h3>Kompüter sistemlərinin təmiri və servisi</h3>
+                    <p style="color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem;">ADNSU nəzdində Sənaye və Texnologiya Kolleci | Sent 2023 - İyul 2025</p>
+                    <p>Hərbi xidmətdən sonra ixtisasın ləğvi ilə bağlı yeni ixtisasa yönləndirilmə. Help Desk Support olaraq təyin olunan praktiki təhsilin uğurla başa vurulması.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: var(--secondary-color); box-shadow: 0 0 20px var(--secondary-color), inset 0 0 10px var(--secondary-color);"></div>
+                <div class="timeline-content" style="border-color: rgba(0, 212, 255, 0.3);">
+                    <h3>Front-End Developer</h3>
+                    <p style="color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem;">Evo Academy | Fev 2023 - Sent 2023</p>
+                    <p>HTML5, CSS3, JavaScript, Bootstrap, SCSS, TypeScript, ReactJS.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: var(--secondary-color); box-shadow: 0 0 20px var(--secondary-color), inset 0 0 10px var(--secondary-color);"></div>
+                <div class="timeline-content" style="border-color: rgba(0, 212, 255, 0.3);">
+                    <h3>İnformasiya Texnologiyaları</h3>
+                    <p style="color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem;">ADNSU nəzdində Sənaye və Texnologiya Kolleci | 2020 - 2021</p>
+                    <p>Həqiqi Hərbi Xidmət ilə əlaqədar təhsilin dondurulması.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: var(--secondary-color); box-shadow: 0 0 20px var(--secondary-color), inset 0 0 10px var(--secondary-color);"></div>
+                <div class="timeline-content" style="border-color: rgba(0, 212, 255, 0.3);">
+                    <h3>Kompüter Mühəndisliyi</h3>
+                    <p style="color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem;">Developia Engineering Academy | Yan 2019 - İyun 2021</p>
+                    <p>Java, JavaFXML, MySQL, SceneBuilder, Front-End, Spring Framework.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Certifications Grid -->
+        <h3 style="text-align: center; font-size: 3rem; color: #fff; margin: 8rem 0 4rem; font-family: 'Space Grotesk', sans-serif;"><i class="fa-solid fa-certificate" style="color: #ff007f;"></i> Sertifikatlar və Nailiyyətlər</h3>
+        
+        <div class="projects-container">
+            
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-robot" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">World Robot Caspian Cup 2026</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">İyun 2026</p>
+                <p style="font-size: 1.4rem;">Uğurlu iştiraka görə mükafatlandırılmışdır.</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-microchip" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">AI for Business Professionals</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">HP | İyul 2026</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-leaf" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Greentech III Startap Yarışması</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Azərbaycan Texnologiya Universiteti | Aprel 2026</p>
+            </div>
+            
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-chalkboard-user" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Mentor Dəstəyi Proqramı</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Kənd Təsərrüfatı Nazirliyi | Fevral 2026</p>
+                <p style="font-size: 1.4rem;">"Dəqiq kənd təsərrüfatında süni intellektin tətbiqi" layihəsi.</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-seedling" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">HackCotton Startap Müsabiqəsi</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">ADAU & Prime Cotton | Dek 2025</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-hammer" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Rebuild Karabakh Hakatonu</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">QHT Dövlət Dəstəyi Agentliyi | Okt 2025</p>
+                <p style="font-size: 1.4rem;">Təşəkkürnamə</p>
+            </div>
+            
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-brands fa-html5" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Front-End Development Course</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Evo Academy | İyul 2023</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-utensils" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Online Restaurant Web Project</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Developia Engineering | Aprel 2021</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-list-check" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">To Do List Project in Java</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Developia Engineering | Mart 2020</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-scale-balanced" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">Balance Manager Project</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Developia Engineering | Noyabr 2020</p>
+            </div>
+
+            <div class="projects-box" style="padding: 3rem;">
+                <i class="fa-solid fa-wallet" style="font-size: 4rem; margin-bottom: 1.5rem; background: linear-gradient(135deg, #ff007f, var(--secondary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <h3 style="font-size: 2rem;">"My Money" Project</h3>
+                <p style="font-size: 1.4rem; color: var(--main-color);">Developia Engineering | İyun 2019</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="contact" id="contact" style="padding-top: 10rem; padding-bottom: 10rem;">
+        <h2 class="heading" style="margin-bottom: 5rem;">Mənimlə <span>Əlaqə</span></h2>
+
+        <div class="contact-container" style="max-width: 800px; margin: 0 auto; background: linear-gradient(145deg, rgba(20,30,50,0.5), rgba(5,10,20,0.8)); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.05); padding: 5rem; border-radius: 3rem; box-shadow: 0 20px 50px rgba(0,0,0,0.5), inset 0 0 20px rgba(0,255,136,0.05);">
+            <form id="contactForm" onsubmit="submitContactForm(event)" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div class="input-row" style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                    <div class="input-group" style="flex: 1; min-width: 300px; position: relative;">
+                        <i class="fa-solid fa-user" style="position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%); color: var(--main-color); font-size: 1.8rem;"></i>
+                        <input type="text" id="contactName" placeholder="Adınız və Soyadınız" style="width: 100%; padding: 1.8rem 2rem 1.8rem 5rem; font-size: 1.6rem; color: #fff; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 1.5rem; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--main-color)'; this.style.boxShadow='0 0 15px rgba(0,255,136,0.2)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'; this.style.boxShadow='none'">
+                    </div>
+                    <div class="input-group" style="flex: 1; min-width: 300px; position: relative;">
+                        <i class="fa-solid fa-envelope" style="position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%); color: var(--main-color); font-size: 1.8rem;"></i>
+                        <input type="email" id="contactEmail" placeholder="E-mail Ünvanınız" style="width: 100%; padding: 1.8rem 2rem 1.8rem 5rem; font-size: 1.6rem; color: #fff; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 1.5rem; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--main-color)'; this.style.boxShadow='0 0 15px rgba(0,255,136,0.2)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'; this.style.boxShadow='none'">
+                    </div>
+                </div>
+                
+                <div class="input-group" style="position: relative;">
+                    <i class="fa-solid fa-pen" style="position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%); color: var(--main-color); font-size: 1.8rem;"></i>
+                    <input type="text" id="contactSubject" placeholder="Mövzu" style="width: 100%; padding: 1.8rem 2rem 1.8rem 5rem; font-size: 1.6rem; color: #fff; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 1.5rem; outline: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--main-color)'; this.style.boxShadow='0 0 15px rgba(0,255,136,0.2)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'; this.style.boxShadow='none'">
+                </div>
+
+                <div class="input-group" style="position: relative;">
+                    <i class="fa-solid fa-message" style="position: absolute; left: 1.5rem; top: 2rem; color: var(--main-color); font-size: 1.8rem;"></i>
+                    <textarea id="contactMessage" cols="30" rows="6" placeholder="Mesajınız" style="width: 100%; padding: 1.8rem 2rem 1.8rem 5rem; font-size: 1.6rem; color: #fff; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 1.5rem; outline: none; resize: none; transition: 0.3s;" onfocus="this.style.borderColor='var(--main-color)'; this.style.boxShadow='0 0 15px rgba(0,255,136,0.2)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'; this.style.boxShadow='none'"></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;"><i class="fa-solid fa-paper-plane"></i> Mesajı Göndər</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    
+
+    </main>
+
+    <!-- Premium 3D Footer -->
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <div class="footer-box footer-about">
+                <h2>Vüsal<span>.</span></h2>
+                <p>İnnovasiyalar vasitəsilə kənd təsərrüfatı və texnologiya dünyasında fərq yaratmağı hədəfləyən gənc mühəndis.</p>
+                <div class="social-links-3d">
+                    <a href="https://www.linkedin.com/in/vusalsoff" target="_blank" class="social-3d"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/vusalsoff" target="_blank" class="social-3d"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/vusal.sf" target="_blank" class="social-3d"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+            </div>
+            
+            <div class="footer-box footer-links">
+                <h3>Sürətli <span>Keçidlər</span></h3>
+                <ul>
+                    <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> Haqqımda</a></li>
+                    <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Layihələrim</a></li>
+                    <li><a href="#experience"><i class="fa-solid fa-chevron-right"></i> Təcrübə</a></li>
+                    </ul>
+            </div>
+            
+            <div class="footer-box footer-contact">
+                <h3>Əlaqə <span>Məlumatları</span></h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Azərbaycan, Bakı</li>
+                    <li><i class="fa-solid fa-envelope"></i> 00vs999@gmail.com</li>
+                    </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vüsal Süleymanov. Bütün hüquqlar qorunur.</p>
+            <div class="footer-iconTop">
+                <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Floating Widgets -->
+    <div class="floating-widgets">
+        <button class="widget-btn assistant-btn" onclick="openAIAssistant()" title="Süni İntellekt Asistenti">
+            <i class="fa-solid fa-robot"></i>
+        </button>
+        <a href="#" class="widget-btn scroll-top-btn" title="Yuxarı Qayıt">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="assets/js/script.js"></script>
+
+    <!-- RoboX Video Gallery Modal -->
+    <div id="videoModal" class="video-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 9999; justify-content: center; align-items: center; backdrop-filter: blur(10px);">
+        <div class="video-modal-content" style="background: linear-gradient(145deg, rgba(20,30,50,0.9), rgba(5,10,20,1)); border: 1px solid rgba(0,255,136,0.3); padding: 3rem; border-radius: 2rem; width: 90%; max-width: 900px; position: relative; text-align: center; box-shadow: 0 0 50px rgba(0,255,136,0.2);">
+            <span class="close-modal" onclick="closeVideoModal()" style="position: absolute; top: 1.5rem; right: 2rem; font-size: 3rem; color: #fff; cursor: pointer; transition: 0.3s;" onmouseover="this.style.color='var(--main-color)'" onmouseout="this.style.color='#fff'">&times;</span>
+            <h2 style="color: #fff; margin-bottom: 2rem; font-family: 'Space Grotesk', sans-serif;">RoboX Qalereyası</h2>
+            
+            <div class="video-tabs" style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem;">
+                <button class="tab-btn" onclick="switchVideo('assets/videos/robox-trailer.mp4', this)" style="padding: 1rem 2rem; background: var(--main-color); color: #000; border: none; border-radius: 1rem; font-weight: bold; cursor: pointer;">Trailer</button>
+                <button class="tab-btn" onclick="switchVideo('assets/videos/robox-app.mp4', this)" style="padding: 1rem 2rem; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 1rem; font-weight: bold; cursor: pointer;">Tətbiq (App)</button>
+                <button class="tab-btn" onclick="switchVideo('assets/videos/robox-mvp.mov', this)" style="padding: 1rem 2rem; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 1rem; font-weight: bold; cursor: pointer;">MVP Modeli</button>
+            </div>
+
+            <video id="modalVideoPlayer" src="assets/videos/robox-trailer.mp4" controls style="width: 100%; border-radius: 1rem; outline: none; background: #000; max-height: 50vh;"></video>
+        </div>
+    </div>
+
+    <script>
+        function openVideoModal() {
+            document.getElementById('videoModal').style.display = 'flex';
+        }
+        function closeVideoModal() {
+            document.getElementById('videoModal').style.display = 'none';
+            document.getElementById('modalVideoPlayer').pause();
+        }
+        function switchVideo(src, btn) {
+            document.getElementById('modalVideoPlayer').src = src;
+            document.getElementById('modalVideoPlayer').play();
+            
+            // Update button styles
+            let btns = document.querySelectorAll('.tab-btn');
+            btns.forEach(b => {
+                b.style.background = 'rgba(255,255,255,0.1)';
+                b.style.color = '#fff';
+                b.style.border = '1px solid rgba(255,255,255,0.2)';
+            });
+            btn.style.background = 'var(--main-color)';
+            btn.style.color = '#000';
+            btn.style.border = 'none';
+        }
+    </script>
+
+</body>
+</html>
